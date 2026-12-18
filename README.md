@@ -60,7 +60,7 @@ A base de conhecimento foi organizada em sete áreas:
 ├── AGENTS.md
 ├── README.md
 ├── CLAUDE.md
-└── imagens/
+└── x imagens/
     ├── instalacao-hermes/
     ├── arquivos-criados/
     ├── auditoria/
