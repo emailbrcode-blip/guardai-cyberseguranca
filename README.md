@@ -31,12 +31,10 @@ A base de conhecimento foi organizada em sete áreas:
 
 ```text
 .
-├── AGENTS.md
-├── README.md
-├── CLAUDE.md
+
 ├── agent/
-│   ├── persona.md
-│   └── knowledge/
+│   ├── knowledge/
+│   └── persona.md
 │       ├── dio-platform.md
 │       ├── learning-experiences.md
 │       ├── security-basics.md
@@ -46,19 +44,22 @@ A base de conhecimento foi organizada em sete áreas:
 │       ├── application-security.md
 │       ├── python-security.md
 │       └── ai-security.md
-├── skills/
-│   ├── README.md
-│   └── vulnerability-analysis/
-│       ├── SKILL.md
-│       └── README.md
-├── labs/
-│   └── sql-injection/
-│       └── app.py
 ├── docs/
 │   ├── glossary.md
 │   ├── youcom-mcp.md
 │   ├── testes-e-resultados.md
 │   └── comparacao-com-ia-convencional.md
+├── labs/
+│   └── sql-injection/
+│       └── app.py
+├── skills/
+│   ├── README.md
+│   └── vulnerability-analysis/
+│       ├── SKILL.md
+│       └── README.md
+├── AGENTS.md
+├── README.md
+├── CLAUDE.md
 └── imagens/
     ├── instalacao-hermes/
     ├── arquivos-criados/
